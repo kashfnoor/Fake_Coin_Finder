@@ -69,8 +69,21 @@ Repeatedly divides the coins into smaller subsets to identify the counterfeit co
 
 ### Time Complexity
 ```text
-O(log n)
+O(log2n)
 ```
+# How to Play
+
+1. Start the game.
+2. Enter the number of coins.
+3. Click coins to select them.
+4. Press **Weigh Selected** to test weights.
+5. Analyze the weighing results.
+6. Continue testing until confident.
+7. Press **Guess Fake** and select the counterfeit coin.
+
+You can also use:
+- **Auto BF** → to watch Brute Force solving
+- **Auto D&C** → to watch Divide & Conquer solving
 
 ---
 
